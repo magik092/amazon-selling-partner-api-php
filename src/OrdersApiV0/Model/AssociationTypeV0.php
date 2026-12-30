@@ -45,6 +45,7 @@ class AssociationTypeV0
      * Possible values of this enum
      */
     const VALUE_ADD_SERVICE = 'VALUE_ADD_SERVICE';
+    const WARRANTY = 'WARRANTY';
     
     /**
      * Gets allowable values of the enum
@@ -54,6 +55,7 @@ class AssociationTypeV0
     {
         return [
             self::VALUE_ADD_SERVICE,
+            self::WARRANTY,
         ];
     }
 }
